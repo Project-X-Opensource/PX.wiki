@@ -1,0 +1,1 @@
+[[File:Project X Open Source Decentralized Multi Blockchain & Smart Contract Protocol, White Page.pdf|thumb|A fully decentralized governance, third generation blockchain network with a smart contract platform focused on innovation, and sustainability.]]
